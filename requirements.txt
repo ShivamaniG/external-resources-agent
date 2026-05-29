@@ -1,0 +1,7 @@
+agno
+openai
+ddgs
+duckdb
+requests
+pydantic
+python-dotenv
